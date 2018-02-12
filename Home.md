@@ -1,3 +1,3 @@
 Screen Shot
 
-![](https://screenshot.net/krnjja1)
+![](https://i.screenshot.net/krnjja1)
